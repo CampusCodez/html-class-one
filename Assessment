@@ -1,0 +1,210 @@
+🧩 20 HTML Practical Tasks Based on the Class Example
+🧱 STRUCTURE & PAGE LAYOUT (Header, Nav, Section, Footer)
+Task 1: Create a Company Homepage
+
+Create a webpage for a fictional company called “CloudNova Tech”.
+
+Include a <header> with a company logo (text-based), a <nav> with 4 menu links, and a <footer> with copyright info.
+
+Task 2: Build a Restaurant Page Layout
+
+Use <header>, <nav>, and <section> tags.
+
+Add a “Menu”, “Reservation”, and “Contact” link in the navigation bar.
+
+In the main section, include 3 dishes with images, names, and prices.
+
+Task 3: Create a Portfolio Header
+
+Include your name in <h1> inside a <header>.
+
+Add navigation links: “Home”, “Projects”, “About”, “Contact”.
+
+Add a search input inside the header with placeholder="Search Projects...".
+
+📰 CONTENT ORGANIZATION USING DIVS & SECTIONS
+Task 4: Design a Product Showcase
+
+Create a <section> with three <div>s, each representing a product.
+
+Each product should have an image, a product name, and a short description.
+
+Add a class product for styling consistency.
+
+Task 5: Build an Event Listing Page
+
+Add three events inside a <section id="events">.
+
+Each event should display:
+
+Event Title (<h2>)
+
+Event Description (<p>)
+
+Event Date (<h4>)
+
+Use meaningful IDs like first-event, second-event, etc.
+
+Task 6: Create a Travel Destination Section
+
+Add 4 destinations as <div class="destination">.
+
+Each should have:
+
+A picture of the place
+
+A title
+
+A one-sentence description
+
+The country name in <h4>
+
+🖼️ IMAGES & LINKS PRACTICE
+Task 7: Build an Online Gallery
+
+Create a “Photo Gallery” section with six images.
+
+Each image should have:
+
+class="gallery-photo"
+
+A descriptive alt attribute
+
+Add a title above each image with <h3>.
+
+Task 8: Create a Navigation Footer
+
+In your <footer>, add 4 links:
+
+“Privacy Policy”
+
+“Terms of Service”
+
+“Help Center”
+
+“Contact Us”
+
+Make sure each link leads to a placeholder .html file.
+
+✏️ FORMS PRACTICE
+Task 9: Create a Newsletter Signup Form
+
+Add inputs for:
+
+Full Name
+
+Email Address
+
+“Subscribe” button
+
+Use placeholder for each field, and wrap each input in a <div>.
+
+Task 10: Build a Student Registration Form
+
+Use labels for:
+
+Name, Email, Password, Course, Date of Birth.
+
+Add a “Register” button (type="submit").
+
+Group inputs in a <form> and wrap each with <div>.
+
+Task 11: Create a Feedback Form
+
+Inputs: Name, Email, Message (use <textarea>), and a Rating (number 1–5).
+
+Add a submit button.
+
+Ensure all fields use placeholders or labels.
+
+Task 12: Build a Hotel Booking Form
+
+Add inputs for:
+
+Guest Name
+
+Check-in Date
+
+Check-out Date
+
+Number of Guests
+
+Room Type (use <select> and <option>)
+
+Include a Book Now button.
+
+Task 13: Create an Appointment Form
+
+Create a form with:
+
+Name
+
+Email
+
+Date
+
+Time
+
+Message box
+
+Add a Reset and a Submit button.
+
+🧾 TABLE PRACTICE
+Task 14: Build a Product Price Table
+
+Table with columns: Product, Category, Price, Stock Status.
+
+Add 4 rows of data.
+
+Include a heading above the table: “Available Products”.
+
+Task 15: Create a Student Score Table
+
+Columns: Name, Subject, Score, Grade.
+
+Add at least 5 students.
+
+Include both <thead> and <tbody> tags.
+
+Task 16: Build a Contact Directory
+
+Columns: Full Name, Position, Email, Phone Number.
+
+Add 4 entries for a fictional company’s team.
+
+Task 17: Create a Flight Schedule Table
+
+Columns: Flight No., Destination, Departure Time, Status.
+
+Add at least 3 flight rows with realistic data.
+
+💡 COMBINED TASKS (Applying Multiple Concepts)
+Task 18: Create an e-Learning Dashboard
+
+Header: “CodeLearn Platform”
+
+Nav links: “Courses”, “Students”, “Instructors”, “Logout”
+
+Section 1: 3 Course cards (each with image, title, and short description).
+
+Section 2: Table of enrolled students.
+
+Task 19: Build a Job Application Page
+
+Header: “Apply for Your Dream Job”
+
+A form with fields for:
+
+Full Name, Email, Position, Resume Upload (type="file")
+
+Table below showing “Recent Applicants” (Name, Position, Status).
+
+Task 20: Create a Music Library Page
+
+Header with “My Music Library” title.
+
+Section 1: 3 “Album” cards (image + artist name + description).
+
+Section 2: Table of top 5 songs (Title, Artist, Duration).
+
+Footer with “Follow us on” links.

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>a job applicatin page</title>
+  </head>
+  <body>
+    <header><h1>Apply for your Dream Job</h1></header>
+    <form>
+      <div>
+        <label for="name">FullName</label><br />
+        <input type="text" />
+      </div>
+      <div>
+        <label for="email">Email</label><br />
+        <input type="email" />
+      </div>
+      <div>
+        <label for="text">Position</label><br>
+        <input type="text" />
+      </div>
+      <div>
+        <label for="text">Resume</label>
+        <input type="file" />
+      </div>
+    </form>
+    <header>
+        <h2><center>Recent Applicants</center></h1>
+    </header>
+    <table>
+      <style>
+        table,
+        th,
+        td {
+          border: 1px solid black;
+          text-align: center;
+        }
+        table {
+          width: 100%;
+          margin-top: 40px;
+        }
+      </style>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Position</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Joshua</td>
+          <td>Accountant</td>
+          <td>Approved</td>
+        </tr>
+        <tr>
+          <td>Adewunmi</td>
+          <td>Clerk</td>
+          <td>Approved</td>
+        </tr>
+        <tr>
+          <td>Samson</td>
+          <td>Attendant</td>
+          <td>Pending</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
